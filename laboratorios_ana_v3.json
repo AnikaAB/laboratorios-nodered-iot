@@ -1,0 +1,4908 @@
+[
+    {
+        "id": "ea818578e34df0d0",
+        "type": "tab",
+        "label": "Markdown",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4a1cae6cef2b9515",
+        "type": "tab",
+        "label": "Laboratorio 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "7b2218b49e24139b",
+        "type": "tab",
+        "label": "Laboratorio 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c166a0b5ae7aa658",
+        "type": "tab",
+        "label": "Laboratorio 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "647ee1833c7368d1",
+        "type": "tab",
+        "label": "Laboratorio 4",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "b7a06ba01b2a849a",
+        "type": "tab",
+        "label": "Laboratorio 5 - HTTP CLIENT",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "aac481d5cd2fb5c0",
+        "type": "tab",
+        "label": "Laboratorio 5 - HTTP SERVER",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "cb3a492d7ec5a358",
+        "type": "tab",
+        "label": "Laboratorio 6 - CLIMA",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "6e6159ea23bf5c1e",
+        "type": "tab",
+        "label": "Laboratorio 6 - CLIMA _DASHBOARD",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "196a18a672f2fec7",
+        "type": "tab",
+        "label": "Laboratorio 7 - Markdown",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "cfec49974f0983f1",
+        "type": "group",
+        "z": "196a18a672f2fec7",
+        "name": "",
+        "style": {
+            "stroke": "#ffcf3f",
+            "fill": "#ffdf7f",
+            "label": true
+        },
+        "nodes": [
+            "6eb58f8780322106",
+            "f856bf9713c7d1b5"
+        ],
+        "x": 74,
+        "y": 19,
+        "w": 192,
+        "h": 122
+    },
+    {
+        "id": "cf2e58e4a690fbda",
+        "type": "group",
+        "z": "196a18a672f2fec7",
+        "name": "",
+        "style": {
+            "stroke": "#0070c0",
+            "fill": "#bfdbef",
+            "label": true
+        },
+        "nodes": [
+            "944b5926cbdc56dc",
+            "772fa2f447480695",
+            "f0737a7468a8b8ba",
+            "8cfacc774bfc7188",
+            "f1a1f8e34d54674d",
+            "604cd1e064a0f5a1",
+            "ed98ab0f4215bc20"
+        ],
+        "x": 304,
+        "y": 339,
+        "w": 582,
+        "h": 282
+    },
+    {
+        "id": "6f9ebe4b72cf02b1",
+        "type": "group",
+        "z": "196a18a672f2fec7",
+        "name": "",
+        "style": {
+            "stroke": "#92d04f",
+            "label": true,
+            "fill": "#c8e7a7",
+            "color": "#addb7b"
+        },
+        "nodes": [
+            "12bf32deabedf9e4",
+            "525409d753daf2fe",
+            "c4bba4a918f02857",
+            "3cb03bdcd8d22463",
+            "a3cbce08204112a9",
+            "b417f46410172aae",
+            "5ef62a257b52ab0d",
+            "f4ca55907b052ed3"
+        ],
+        "x": 284,
+        "y": 19,
+        "w": 602,
+        "h": 302
+    },
+    {
+        "id": "4074f56338e0c6cd",
+        "type": "ui-base",
+        "name": "Dashboard - Ana",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "86fa0ba74d2bf07e",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#f5ebe0",
+            "primary": "#a0522d",
+            "bgPage": "#fdf5ec",
+            "groupBg": "#fceee3",
+            "groupOutline": "#c4967a"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "20px",
+            "groupGap": "18px",
+            "groupBorderRadius": "20px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "c4768ef2a755a006",
+        "type": "ui-page",
+        "name": "Laboratorio 1",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "408cb6fb88ff3691",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a5247f96b933a03a",
+        "type": "ui-group",
+        "name": "Group 2",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "fc9bb3a95a0a87e2",
+        "type": "ui-group",
+        "name": "Grupo4",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "96c73d4e9e2a8b8b",
+        "type": "ui-group",
+        "name": "Grupo3",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "af88047ac5220328",
+        "type": "ui-page",
+        "name": "Home",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "notebook",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "d57a3a0fdd215238",
+        "type": "ui-group",
+        "name": "HOME",
+        "page": "af88047ac5220328",
+        "width": "13",
+        "height": "6",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "f13249b08c5de358",
+        "type": "ui-page",
+        "name": "Laboratorio 3",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page4",
+        "icon": "home",
+        "layout": "notebook",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "89b1712511667702",
+        "type": "ui-page",
+        "name": "Laboratorio 4",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page5",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 5,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "e053d12e4e06daee",
+        "type": "ui-group",
+        "name": "Group 7",
+        "page": "07d1bfea812077db",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "e52c3cc636ea9208",
+        "type": "ui-theme",
+        "name": "Theme Name",
+        "colors": {
+            "surface": "#f5ebe0",
+            "primary": "#a0522d",
+            "bgPage": "#fdf5ec",
+            "groupBg": "#fceee3",
+            "groupOutline": "#c4967a"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "20px",
+            "groupGap": "18px",
+            "groupBorderRadius": "20px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "3f650fb6cea2b239",
+        "type": "ui-page",
+        "name": "Laboratorio 2",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page7",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "3cb71c554ff942e6",
+        "type": "ui-group",
+        "name": "Laboratorio2",
+        "page": "3f650fb6cea2b239",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "1e509c5edeab325f",
+        "type": "ui-group",
+        "name": "Formato de fecha",
+        "page": "f13249b08c5de358",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "b3cbac788a2c5f33",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mosquito",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "bd72f842f059edc0",
+        "type": "mqtt-broker",
+        "name": "mosquito",
+        "broker": "127.0.0.1",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "cb8cb67555a44916",
+        "type": "ui-group",
+        "name": "Sensores",
+        "page": "89b1712511667702",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "46d722b6eff49e03",
+        "type": "ui-group",
+        "name": "Alertas",
+        "page": "89b1712511667702",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "f96ddc253510bf27",
+        "type": "ui-theme",
+        "name": "Theme Name",
+        "colors": {
+            "surface": "#f5ebe0",
+            "primary": "#a0522d",
+            "bgPage": "#fdf5ec",
+            "groupBg": "#fceee3",
+            "groupOutline": "#c4967a"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "20px",
+            "groupGap": "18px",
+            "groupBorderRadius": "20px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "7798286953b50f7d",
+        "type": "ui-group",
+        "name": "Group 15",
+        "page": "fd610fd664f08713",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "21ed8eeb4314f9cb",
+        "type": "ui-theme",
+        "name": "Theme Name",
+        "colors": {
+            "surface": "#f5ebe0",
+            "primary": "#a0522d",
+            "bgPage": "#fdf5ec",
+            "groupBg": "#fceee3",
+            "groupOutline": "#c4967a"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "20px",
+            "groupGap": "18px",
+            "groupBorderRadius": "20px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "661f25aaa1280ade",
+        "type": "ui-page",
+        "name": "Laboratorio 5",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page6",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 6,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "5a249a6916208e90",
+        "type": "ui-group",
+        "name": "Clima",
+        "page": "661f25aaa1280ade",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "0b8941d7a8d9dd18",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#f5ebe0",
+            "primary": "#a0522d",
+            "bgPage": "#fdf5ec",
+            "groupBg": "#fceee3",
+            "groupOutline": "#c4967a"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "20px",
+            "groupGap": "18px",
+            "groupBorderRadius": "20px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "96d904c1b7f82c73",
+        "type": "ui-page",
+        "name": "Laboratorio 6",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page8",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 7,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "2238a9c4c006d217",
+        "type": "ui-group",
+        "name": "Temperatura",
+        "page": "cd574b76a6df4edf",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "9b911847b9a6e3d4",
+        "type": "ui-page",
+        "name": "Laboratorio 7",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page12",
+        "icon": "home",
+        "layout": "notebook",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 8,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "af0555010242ac71",
+        "type": "ui-page",
+        "name": "Lab 7 - Grupo 1",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page11",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 9,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "a91397f2280d601c",
+        "type": "ui-page",
+        "name": "Lab 7 - Grupo 2",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page13",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 10,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "b441c3b6f2b8f6d1",
+        "type": "ui-group",
+        "name": "Botones",
+        "page": "3f650fb6cea2b239",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "15a3fa736c210cc1",
+        "type": "ui-group",
+        "name": "WeatherStack ",
+        "page": "96d904c1b7f82c73",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "e26cc85ef8bd5708",
+        "type": "ui-group",
+        "name": "Home",
+        "page": "9b911847b9a6e3d4",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "982ca0601e8c4fd6",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "af0555010242ac71",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "458cfbc83160a338",
+        "type": "ui-group",
+        "name": "Group 2",
+        "page": "a91397f2280d601c",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "227e6acbac68efcd",
+        "type": "ui-markdown",
+        "z": "ea818578e34df0d0",
+        "group": "d57a3a0fdd215238",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "content": "# ✦ Bienvenida ✦\n\n# Consolidados de Laboratorios\n### IoT · Node-RED · Dashboard 2.0\n\n👤 *Ana Mishelle Vásquez Fariño* · 📚 *6to B*\n\n---\n\n## 🔬 Laboratorio 1 — Componentes del Dashboard\n\nGráficos, botones, sliders e indicadores para visualizar datos en tiempo real.\n\n➜ [Ir al Laboratorio 1](/dashboard/page1)\n\n---\n\n## 📊 Laboratorio 2 — Gráficos Interactivos\n\nVisualización de datos con nodos Function, Inject, Random y UI Chart en tiempo real.\n\n➜ [Ir al Laboratorio 2](/dashboard/page7)\n\n---\n\n## 🕐 Laboratorio 3 — Fecha y Hora Ecuador\n\nFecha y hora de Ecuador en formato personalizado con nodos Inject y Function.\n\n➜ [Ir al Laboratorio 3](/dashboard/page4)\n\n---\n\n## 🌡️ Laboratorio 4 — Gauge de Temperatura\n\nIndicador tipo Gauge con rangos de color para monitoreo de temperatura en tiempo real.\n\n➜ [Ir al Laboratorio 4](/dashboard/page5)\n\n---\n\n## 🌐 Laboratorio 5 — HTTP Cliente–Servidor\n\nComunicación HTTP entre cliente y servidor enviando temperatura y humedad aleatorias.\n\n➜ [Ir al Laboratorio 5](/dashboard/page6)\n\n---\n\n## ☁️ Laboratorio 6 — Clima en Tiempo Real\n\nConsulta climática con la API WeatherStack — temperatura, humedad y ubicación al instante.\n\n➜ [Ir al Laboratorio 6](/dashboard/page8)\n\n---\n\n## 🤖 Laboratorio 7 — Panel Multi-página con Markdown\n\nPanel con varias páginas interconectadas mediante Markdown y botones de navegación. La página principal muestra contenido formateado con enlaces hacia los grupos 1 y 2, donde se generan valores aleatorios y se puede navegar entre páginas.\n\n➜ [Ir al Laboratorio 7](/dashboard/page12)\n\n---\n\n✦ Universidad Técnica de Machala · IoT 2025 ✦",
+        "className": "",
+        "x": 170,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8219bc08871a443f",
+        "type": "inject",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "Hola",
+        "payload": "",
+        "payloadType": "date",
+        "x": 270,
+        "y": 180,
+        "wires": [
+            [
+                "fe6c3cdc0fcd3892",
+                "7b669fbfc06e8dea"
+            ]
+        ]
+    },
+    {
+        "id": "fe6c3cdc0fcd3892",
+        "type": "random",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 440,
+        "y": 260,
+        "wires": [
+            [
+                "cc325494118dd328",
+                "aabe5fe350b7500a",
+                "4743cb4396808dc8",
+                "a5aa29e6e3cfc200"
+            ]
+        ]
+    },
+    {
+        "id": "aabe5fe350b7500a",
+        "type": "ui-gauge",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "group": "96c73d4e9e2a8b8b",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 610,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4743cb4396808dc8",
+        "type": "ui-chart",
+        "z": "4a1cae6cef2b9515",
+        "group": "a5247f96b933a03a",
+        "name": "",
+        "label": "chart",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "3",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 610,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1fa8305c877f7b78",
+        "type": "ui-text",
+        "z": "4a1cae6cef2b9515",
+        "group": "408cb6fb88ff3691",
+        "order": 3,
+        "width": "2",
+        "height": "1",
+        "name": "",
+        "label": "Number",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#8b3a3a",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 620,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "cc325494118dd328",
+        "type": "ui-notification",
+        "z": "4a1cae6cef2b9515",
+        "ui": "4074f56338e0c6cd",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#1a1a2e",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 650,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "82af0fc6f4084b9a",
+        "type": "ui-button",
+        "z": "4a1cae6cef2b9515",
+        "group": "fc9bb3a95a0a87e2",
+        "name": "",
+        "label": "button",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "#2a9286",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 410,
+        "y": 500,
+        "wires": [
+            [
+                "4a92371fff1f6535"
+            ]
+        ]
+    },
+    {
+        "id": "4ef5aa578310334f",
+        "type": "ui-switch",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "label": "switch",
+        "group": "fc9bb3a95a0a87e2",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 410,
+        "y": 540,
+        "wires": [
+            [
+                "4a92371fff1f6535"
+            ]
+        ]
+    },
+    {
+        "id": "5770297e18fa4bba",
+        "type": "ui-slider",
+        "z": "4a1cae6cef2b9515",
+        "group": "fc9bb3a95a0a87e2",
+        "name": "",
+        "label": "slider",
+        "tooltip": "",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 410,
+        "y": 600,
+        "wires": [
+            [
+                "4a92371fff1f6535"
+            ]
+        ]
+    },
+    {
+        "id": "c46c27870c25635b",
+        "type": "ui-gauge",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "group": "408cb6fb88ff3691",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 610,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a5aa29e6e3cfc200",
+        "type": "ui-text",
+        "z": "4a1cae6cef2b9515",
+        "group": "96c73d4e9e2a8b8b",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Text",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": true,
+        "font": "Century Gothic,CenturyGothic,AppleGothic,sans-serif",
+        "fontSize": 16,
+        "color": "#8b3a3a",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 610,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "7b669fbfc06e8dea",
+        "type": "random",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "low": 1,
+        "high": "10",
+        "inte": "true",
+        "property": "payload",
+        "x": 440,
+        "y": 120,
+        "wires": [
+            [
+                "c46c27870c25635b",
+                "1fa8305c877f7b78",
+                "269c55d149e9b7b3"
+            ]
+        ]
+    },
+    {
+        "id": "269c55d149e9b7b3",
+        "type": "ui-switch",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "label": "switch",
+        "group": "408cb6fb88ff3691",
+        "order": 1,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 610,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7406a67a0c1d3d04",
+        "type": "ui-text-input",
+        "z": "4a1cae6cef2b9515",
+        "group": "fc9bb3a95a0a87e2",
+        "name": "",
+        "label": "text",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 850,
+        "y": 560,
+        "wires": [
+            [
+                "38f66bfc0bf1e08d"
+            ]
+        ]
+    },
+    {
+        "id": "9b061de94f164ae2",
+        "type": "ui-number-input",
+        "z": "4a1cae6cef2b9515",
+        "group": "fc9bb3a95a0a87e2",
+        "name": "",
+        "label": "number",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "spinner": "default",
+        "x": 860,
+        "y": 520,
+        "wires": [
+            [
+                "38f66bfc0bf1e08d"
+            ]
+        ]
+    },
+    {
+        "id": "38f66bfc0bf1e08d",
+        "type": "ui-notification",
+        "z": "4a1cae6cef2b9515",
+        "ui": "4074f56338e0c6cd",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#1a1a2e",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 1070,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f88b2a8860806851",
+        "type": "ui-text-input",
+        "z": "4a1cae6cef2b9515",
+        "group": "fc9bb3a95a0a87e2",
+        "name": "",
+        "label": "Date",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "date",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 710,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0b2de17a073120d2",
+        "type": "inject",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 1190,
+        "y": 200,
+        "wires": [
+            [
+                "2ac8b2a362d8575b"
+            ]
+        ]
+    },
+    {
+        "id": "f26cf5241c42110a",
+        "type": "inject",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "x": 1190,
+        "y": 280,
+        "wires": [
+            [
+                "2ac8b2a362d8575b"
+            ]
+        ]
+    },
+    {
+        "id": "2ac8b2a362d8575b",
+        "type": "ui-led",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "group": "fc9bb3a95a0a87e2",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "label": "",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-end",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#000000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#ff0000"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "square",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 1350,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "f01b534fdd3ab987",
+        "type": "inject",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "0.5",
+        "topic": "x",
+        "payload": "",
+        "payloadType": "date",
+        "x": 870,
+        "y": 60,
+        "wires": [
+            [
+                "cb588768c923a688"
+            ]
+        ]
+    },
+    {
+        "id": "c1ede99c34e8c797",
+        "type": "inject",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "y",
+        "payload": "",
+        "payloadType": "date",
+        "x": 870,
+        "y": 100,
+        "wires": [
+            [
+                "66477e985eb9bf4a"
+            ]
+        ]
+    },
+    {
+        "id": "b39c5ad5090a9497",
+        "type": "inject",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "z",
+        "payload": "",
+        "payloadType": "date",
+        "x": 870,
+        "y": 140,
+        "wires": [
+            [
+                "2a7c3db2060b3117"
+            ]
+        ]
+    },
+    {
+        "id": "cb588768c923a688",
+        "type": "random",
+        "z": "4a1cae6cef2b9515",
+        "name": "x",
+        "low": 1,
+        "high": "10",
+        "inte": "true",
+        "property": "payload",
+        "x": 1010,
+        "y": 60,
+        "wires": [
+            [
+                "f232f19c4ebb726b"
+            ]
+        ]
+    },
+    {
+        "id": "66477e985eb9bf4a",
+        "type": "random",
+        "z": "4a1cae6cef2b9515",
+        "name": "y",
+        "low": 1,
+        "high": "10",
+        "inte": "true",
+        "property": "payload",
+        "x": 1010,
+        "y": 100,
+        "wires": [
+            [
+                "f232f19c4ebb726b"
+            ]
+        ]
+    },
+    {
+        "id": "2a7c3db2060b3117",
+        "type": "random",
+        "z": "4a1cae6cef2b9515",
+        "name": "z",
+        "low": 1,
+        "high": "10",
+        "inte": "true",
+        "property": "payload",
+        "x": 1010,
+        "y": 140,
+        "wires": [
+            [
+                "f232f19c4ebb726b"
+            ]
+        ]
+    },
+    {
+        "id": "f232f19c4ebb726b",
+        "type": "ui-chart",
+        "z": "4a1cae6cef2b9515",
+        "group": "408cb6fb88ff3691",
+        "name": "",
+        "label": "chart",
+        "order": 4,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "3",
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 1190,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4a92371fff1f6535",
+        "type": "ui-chart",
+        "z": "4a1cae6cef2b9515",
+        "group": "fc9bb3a95a0a87e2",
+        "name": "",
+        "label": "chart",
+        "order": 8,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "3",
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 630,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "96384ec39f8dec13",
+        "type": "inject",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "numero",
+        "payload": "80",
+        "payloadType": "num",
+        "x": 840,
+        "y": 420,
+        "wires": [
+            [
+                "6fa98c87baa21a9f"
+            ]
+        ]
+    },
+    {
+        "id": "6fa98c87baa21a9f",
+        "type": "switch",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "gt",
+                "v": "50",
+                "vt": "str"
+            },
+            {
+                "t": "lt",
+                "v": "15",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1030,
+        "y": 420,
+        "wires": [
+            [
+                "1ec84455e50d9562"
+            ],
+            [
+                "2d49c1bce8ca24d7"
+            ]
+        ]
+    },
+    {
+        "id": "2d49c1bce8ca24d7",
+        "type": "change",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "menor a 15",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1200,
+        "y": 460,
+        "wires": [
+            [
+                "ceff6059f550b266"
+            ]
+        ]
+    },
+    {
+        "id": "ceff6059f550b266",
+        "type": "ui-led",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "group": "a5247f96b933a03a",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "label": "",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "states": [
+            {
+                "value": "menor a 15",
+                "valueType": "str",
+                "color": "#ff0000"
+            },
+            {
+                "value": "mayor a 50",
+                "valueType": "str",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 1390,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "1ec84455e50d9562",
+        "type": "change",
+        "z": "4a1cae6cef2b9515",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "mayor a 50",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1200,
+        "y": 360,
+        "wires": [
+            [
+                "ceff6059f550b266"
+            ]
+        ]
+    },
+    {
+        "id": "9da0b50ac7d92db7",
+        "type": "ui-text",
+        "z": "4a1cae6cef2b9515",
+        "group": "a5247f96b933a03a",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Mayor a 50(verde) | Menor a 15(Rojo)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#8b3a3a",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 910,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "1fe028b872b5a714",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var m={};\nm.labels = [\"January\", \"February\", \"March\", \"April\", \"May\", \"June\", \"July\"];\nm.series = ['Series A', 'Series B', 'Series C'];\nm.data = [\n    [65, 59, 80, 81, 56, 55, 40],\n    [28, 48, 40, 19, 86, 27, 90],\n    [38, 28, 20, 49, 45, 60, 20]\n  ];\nreturn {payload:[m]};",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 340,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292"
+            ]
+        ]
+    },
+    {
+        "id": "adfeae206e64b794",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var chart = [{\n    \"series\":[\"A\",\"B\",\"C\"],\n    \"data\":[[{\"x\":1504029632890,\"y\":5},{\"x\":1504029636001,\"y\":4},{\"x\":1504029638656,\"y\":2}],[{\"x\":1504029633514,\"y\":6},{\"x\":1504029636622,\"y\":7},{\"x\":1504029639539,\"y\":6}],[{\"x\":1504029634400,\"y\":7},{\"x\":1504029637959,\"y\":9},{\"x\":1504029640317,\"y\":7}]],\n    \"labels\":[\"\"]\n}];\nmsg.payload = chart;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 180,
+        "wires": [
+            [
+                "604ed19909262d68"
+            ]
+        ]
+    },
+    {
+        "id": "22f147e9794f2307",
+        "type": "random",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "low": "1",
+        "high": "10000000",
+        "inte": "true",
+        "x": 300,
+        "y": 540,
+        "wires": [
+            [
+                "604ed19909262d68"
+            ]
+        ]
+    },
+    {
+        "id": "e37754c8d150dc75",
+        "type": "inject",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 130,
+        "y": 540,
+        "wires": [
+            [
+                "22f147e9794f2307"
+            ]
+        ]
+    },
+    {
+        "id": "e5b73449d9903c2b",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var m={};\nm.labels = [10,20,30,40,50,60,70];\nm.series = ['Series A', 'Series B', 'Series C', 'Series D'];\nm.data = [\n    [65, 59, 80, 81, 56, 55, 40],\n    [28, 48, 40, 19, 86, 27, 90],\n    [38, 28, 20, 49, 45, 60, 20],\n    [58, 18, 40, 29, 15, 30, 60]\n  ];\nreturn {payload:[m]};",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 380,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292"
+            ]
+        ]
+    },
+    {
+        "id": "d57be1290bdb57c3",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var chart = [{\n    \"series\":[\"A\",\"B\",\"C\"],\n        \"data\":[[{\"x\":1,\"y\":5},{\"x\":2,\"y\":4},{\"x\":3,\"y\":2}],[{\"x\":4,\"y\":6},{\"x\":5,\"y\":7},{\"x\":6,\"y\":6}],[{\"x\":7,\"y\":7},{\"x\":8,\"y\":9},{\"x\":9,\"y\":7}]],\n    \"labels\":[\"\"]\n}];\nmsg.payload = chart;\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 220,
+        "wires": [
+            [
+                "604ed19909262d68"
+            ]
+        ]
+    },
+    {
+        "id": "6bc764fab5f63dfb",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var m = {};\nm.labels = [\"Download\", \"In-Store\", \"Mail-Order\"];\nm.data = [[300, 500, 100]];\nm.series = [\"Sales\"];\nreturn {payload:[m],topic:msg.topic};",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 580,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292",
+                "426bed335536fa25"
+            ]
+        ]
+    },
+    {
+        "id": "d3412baebc2bcf92",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var chart = [{\n    \"series\":[\"A\",\"B\",\"C\"],\n        \"data\":[[{\"x\":1000000,\"y\":5},{\"x\":2000000,\"y\":4},{\"x\":3000000,\"y\":2}],[{\"x\":4000000,\"y\":6},{\"x\":5000000,\"y\":7},{\"x\":6000000,\"y\":6}],[{\"x\":7000000,\"y\":7},{\"x\":8000000,\"y\":9},{\"x\":9000000,\"y\":7}]],\n    \"labels\":[\"\"]\n}];\nmsg.payload = chart;\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 260,
+        "wires": [
+            [
+                "604ed19909262d68"
+            ]
+        ]
+    },
+    {
+        "id": "547f0e3b38db9425",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var chart = [{\n    \"series\":[\"A\",\"B\",\"C\"],\n        \"data\":[[{\"x\":1000000000,\"y\":5},{\"x\":2000000000,\"y\":4},{\"x\":3000000000,\"y\":2}],[{\"x\":4000000000,\"y\":6},{\"x\":5000000000,\"y\":7},{\"x\":6000000000,\"y\":6}],[{\"x\":7000000000,\"y\":7},{\"x\":8000000000,\"y\":9},{\"x\":9000000000,\"y\":7}]],\n    \"labels\":[\"\"]\n}];\nmsg.payload = chart;\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 300,
+        "wires": [
+            [
+                "604ed19909262d68"
+            ]
+        ]
+    },
+    {
+        "id": "d78240d260b2e07e",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var m={\n    \"series\":[\"X\",\"Y\",\"Z\"],\n    \"data\":[[5,6,9],[3,8,5],[6,7,2]],\n    \"labels\":[\"Jan\",\"Feb\",\"Mar\"]\n};\nreturn {payload:[m]};",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 500,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "be5d5eb3f5e1f292",
+                "426bed335536fa25"
+            ]
+        ]
+    },
+    {
+        "id": "285c750cf13c5586",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var m = {};\nm.labels = ['2006', '2007', '2008', '2009', '2010', '2011', '2012'];\nm.data = [[28, 48, 40, 19, 86, 27, 90]];\nm.series = ['Series A'];\nreturn {payload:[m],topic:msg.topic};",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 620,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292",
+                "426bed335536fa25"
+            ]
+        ]
+    },
+    {
+        "id": "f936c1bda69bb46f",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "topic",
+        "func": "var m = [\n    {topic:\"X\", payload:22},\n    {topic:\"Y\", payload:66},\n    {topic:\"Z\", payload:42}\n    ];\nreturn [m];",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 140,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292"
+            ]
+        ]
+    },
+    {
+        "id": "cd2f7d8b603d665b",
+        "type": "inject",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 140,
+        "wires": [
+            [
+                "f936c1bda69bb46f"
+            ]
+        ]
+    },
+    {
+        "id": "01a2c735c810bc28",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "label",
+        "func": "var m = [\n    {label:\"A\", payload:22},\n    {label:\"B\", payload:66},\n    {label:\"C\", payload:42},\n    ];\nreturn [m];",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 100,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292"
+            ]
+        ]
+    },
+    {
+        "id": "18012ef03f517db0",
+        "type": "inject",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 100,
+        "wires": [
+            [
+                "01a2c735c810bc28"
+            ]
+        ]
+    },
+    {
+        "id": "aa505a6269d85133",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var m={\n    \"series\":[\"X\",\"Y\",\"Z\"],\n    \"data\":[[5],[3],[6]],\n    \"labels\":[\"Jan\"]\n};\nreturn {payload:[m]};",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 420,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292",
+                "426bed335536fa25"
+            ]
+        ]
+    },
+    {
+        "id": "d240c05983fa0a31",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "func": "var m={\n    \"series\":[\"X\"],\n    \"data\":[[5,3,6]],\n    \"labels\":[\"Jan\",\"Feb\",\"Mar\"]\n};\nreturn {payload:[m]};",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 460,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292",
+                "426bed335536fa25"
+            ]
+        ]
+    },
+    {
+        "id": "096f0fa6f00c7006",
+        "type": "function",
+        "z": "7b2218b49e24139b",
+        "name": "label",
+        "func": "var m = [\n    {label:\"A\", payload:22, series:\"X\"},\n    {label:\"B\", payload:66, series:\"X\"},\n    {label:\"C\", payload:42, series:\"X\"},\n    {label:\"A\", payload:33, series:\"Y\"},\n    {label:\"B\", payload:72, series:\"Y\"},\n    {label:\"C\", payload:12, series:\"Y\"},\n    {label:\"A\", payload:44, series:\"Z\"},\n    {label:\"B\", payload:32, series:\"Z\"},\n    {label:\"C\", payload:80, series:\"Z\"}\n    ];\nreturn [m];",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 300,
+        "y": 60,
+        "wires": [
+            [
+                "604ed19909262d68",
+                "8dce80391923e1ba",
+                "431da6a16031478d",
+                "be5d5eb3f5e1f292"
+            ]
+        ]
+    },
+    {
+        "id": "d3999aef88966179",
+        "type": "inject",
+        "z": "7b2218b49e24139b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 60,
+        "wires": [
+            [
+                "096f0fa6f00c7006"
+            ]
+        ]
+    },
+    {
+        "id": "9ca88467c9b639c9",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 12,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 180,
+        "wires": [
+            [
+                "adfeae206e64b794"
+            ]
+        ]
+    },
+    {
+        "id": "4f3748a603abeb9a",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 10,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 220,
+        "wires": [
+            [
+                "d57be1290bdb57c3"
+            ]
+        ]
+    },
+    {
+        "id": "8928823f009ba822",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 260,
+        "wires": [
+            [
+                "d3412baebc2bcf92"
+            ]
+        ]
+    },
+    {
+        "id": "5e563c58134e91ce",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 300,
+        "wires": [
+            [
+                "547f0e3b38db9425"
+            ]
+        ]
+    },
+    {
+        "id": "2a319bb509225f72",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 340,
+        "wires": [
+            [
+                "1fe028b872b5a714"
+            ]
+        ]
+    },
+    {
+        "id": "8fe4d70facc76824",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 380,
+        "wires": [
+            [
+                "e5b73449d9903c2b"
+            ]
+        ]
+    },
+    {
+        "id": "d3d8528de89dddcf",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 420,
+        "wires": [
+            [
+                "aa505a6269d85133"
+            ]
+        ]
+    },
+    {
+        "id": "e4f7e7cc932ad40e",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 11,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 460,
+        "wires": [
+            [
+                "d240c05983fa0a31"
+            ]
+        ]
+    },
+    {
+        "id": "384bec27ea330121",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 500,
+        "wires": [
+            [
+                "d78240d260b2e07e"
+            ]
+        ]
+    },
+    {
+        "id": "3c136923b9071a5a",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 580,
+        "wires": [
+            [
+                "6bc764fab5f63dfb"
+            ]
+        ]
+    },
+    {
+        "id": "883e3f81669d7e81",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 130,
+        "y": 620,
+        "wires": [
+            [
+                "285c750cf13c5586"
+            ]
+        ]
+    },
+    {
+        "id": "604ed19909262d68",
+        "type": "ui-chart",
+        "z": "7b2218b49e24139b",
+        "group": "3cb71c554ff942e6",
+        "name": "",
+        "label": "chart",
+        "order": 2,
+        "chartType": "bar",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "6",
+        "height": "6",
+        "className": "",
+        "interpolation": "linear",
+        "x": 690,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8dce80391923e1ba",
+        "type": "ui-chart",
+        "z": "7b2218b49e24139b",
+        "group": "3cb71c554ff942e6",
+        "name": "",
+        "label": "chart",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "6",
+        "height": "6",
+        "className": "",
+        "interpolation": "linear",
+        "x": 690,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "431da6a16031478d",
+        "type": "ui-chart",
+        "z": "7b2218b49e24139b",
+        "group": "3cb71c554ff942e6",
+        "name": "",
+        "label": "chart",
+        "order": 3,
+        "chartType": "bar",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "6",
+        "height": "6",
+        "className": "",
+        "interpolation": "linear",
+        "x": 690,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "be5d5eb3f5e1f292",
+        "type": "ui-chart",
+        "z": "7b2218b49e24139b",
+        "group": "3cb71c554ff942e6",
+        "name": "",
+        "label": "chart",
+        "order": 4,
+        "chartType": "pie",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "radial",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "6",
+        "height": "6",
+        "className": "",
+        "interpolation": "linear",
+        "x": 690,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "426bed335536fa25",
+        "type": "ui-chart",
+        "z": "7b2218b49e24139b",
+        "group": "3cb71c554ff942e6",
+        "name": "",
+        "label": "chart",
+        "order": 5,
+        "chartType": "doughnut",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "radial",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "6",
+        "height": "6",
+        "className": "",
+        "interpolation": "linear",
+        "x": 810,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6d39e21448da5e09",
+        "type": "ui-button",
+        "z": "7b2218b49e24139b",
+        "group": "b441c3b6f2b8f6d1",
+        "name": "",
+        "label": "button",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "[]",
+        "payloadType": "json",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 690,
+        "y": 340,
+        "wires": [
+            [
+                "426bed335536fa25",
+                "be5d5eb3f5e1f292",
+                "431da6a16031478d",
+                "604ed19909262d68",
+                "8dce80391923e1ba"
+            ]
+        ]
+    },
+    {
+        "id": "313526af4804754c",
+        "type": "inject",
+        "z": "c166a0b5ae7aa658",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 120,
+        "y": 140,
+        "wires": [
+            [
+                "7cec73039e728157",
+                "bba01891352820af"
+            ]
+        ]
+    },
+    {
+        "id": "bba01891352820af",
+        "type": "debug",
+        "z": "c166a0b5ae7aa658",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 340,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "7cec73039e728157",
+        "type": "function",
+        "z": "c166a0b5ae7aa658",
+        "name": "format",
+        "func": "const fecha = new Date().toLocaleString(\"es-EC\", {\n    timeZone: \"America/Guayaquil\",\n    timeZoneName: \"short\",\n    year: \"numeric\",\n    month: \"2-digit\",\n    day: \"2-digit\",\n    hour: \"2-digit\",\n    minute: \"2-digit\",\n    second: \"2-digit\",\n    hour12: false\n});\n\nmsg.payload = fecha;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 140,
+        "wires": [
+            [
+                "c7dd37f6d5520eca"
+            ]
+        ]
+    },
+    {
+        "id": "c7dd37f6d5520eca",
+        "type": "ui-text-input",
+        "z": "c166a0b5ae7aa658",
+        "group": "1e509c5edeab325f",
+        "name": "",
+        "label": "Fecha:",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 550,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c442f1c26900342f",
+        "type": "mqtt in",
+        "z": "647ee1833c7368d1",
+        "name": "",
+        "topic": "Utmach/IoT/6toB/Ana",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "bd72f842f059edc0",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 190,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "80acc9ba889e43d0",
+        "type": "debug",
+        "z": "647ee1833c7368d1",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "207ef992b78196d2",
+        "type": "ui-gauge",
+        "z": "647ee1833c7368d1",
+        "name": "Temperatura",
+        "group": "cb8cb67555a44916",
+        "order": 2,
+        "value": "$round(payload, 2)",
+        "valueType": "jsonata",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#0000ff",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#0000ff",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30.2",
+                "color": "#00ff00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "37",
+                "color": "#00ff00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "40",
+                "color": "#ffff00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "41",
+                "color": "#ff0000",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 450,
+        "y": 180,
+        "wires": [
+            [
+                "9468459ab5a9844a"
+            ]
+        ]
+    },
+    {
+        "id": "87a700f263d8ec82",
+        "type": "ui-gauge",
+        "z": "647ee1833c7368d1",
+        "name": "Humedad",
+        "group": "cb8cb67555a44916",
+        "order": 1,
+        "value": "$round(payload, 2)",
+        "valueType": "jsonata",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Humedad",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 420,
+        "y": 300,
+        "wires": [
+            [
+                "bb26f4634dd3e271"
+            ]
+        ]
+    },
+    {
+        "id": "79e30859134d3655",
+        "type": "ui-text",
+        "z": "647ee1833c7368d1",
+        "group": "46d722b6eff49e03",
+        "order": 1,
+        "width": "6",
+        "height": "3",
+        "name": "",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "Helvetica, sans-serif",
+        "fontSize": "100",
+        "color": "#ff6b6b",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1090,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "9468459ab5a9844a",
+        "type": "switch",
+        "z": "647ee1833c7368d1",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "lte",
+                "v": "30",
+                "vt": "num"
+            },
+            {
+                "t": "gt",
+                "v": "30",
+                "vt": "num"
+            },
+            {
+                "t": "gte",
+                "v": "37",
+                "vt": "num"
+            },
+            {
+                "t": "gt",
+                "v": "40",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 4,
+        "x": 630,
+        "y": 180,
+        "wires": [
+            [
+                "fede083c83b40fa7"
+            ],
+            [
+                "053e78ae620ced94"
+            ],
+            [
+                "a2cf03c8f6cdaa14"
+            ],
+            [
+                "a6092a881b91709d"
+            ]
+        ]
+    },
+    {
+        "id": "fede083c83b40fa7",
+        "type": "change",
+        "z": "647ee1833c7368d1",
+        "name": "Hipotermia",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Hipotermia",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "blue",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 870,
+        "y": 120,
+        "wires": [
+            [
+                "79e30859134d3655"
+            ]
+        ]
+    },
+    {
+        "id": "bb26f4634dd3e271",
+        "type": "switch",
+        "z": "647ee1833c7368d1",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 570,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a6092a881b91709d",
+        "type": "change",
+        "z": "647ee1833c7368d1",
+        "name": "Critico",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Critico",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "red",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 850,
+        "y": 240,
+        "wires": [
+            [
+                "79e30859134d3655"
+            ]
+        ]
+    },
+    {
+        "id": "a2cf03c8f6cdaa14",
+        "type": "change",
+        "z": "647ee1833c7368d1",
+        "name": "Fiebre",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Fiebre",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "orange",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 850,
+        "y": 200,
+        "wires": [
+            [
+                "79e30859134d3655"
+            ]
+        ]
+    },
+    {
+        "id": "053e78ae620ced94",
+        "type": "change",
+        "z": "647ee1833c7368d1",
+        "name": "Normal",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Normal",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "green",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 860,
+        "y": 160,
+        "wires": [
+            [
+                "79e30859134d3655"
+            ]
+        ]
+    },
+    {
+        "id": "a85d9291a0499a21",
+        "type": "inject",
+        "z": "647ee1833c7368d1",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "41.5432",
+        "payloadType": "num",
+        "x": 200,
+        "y": 140,
+        "wires": [
+            [
+                "207ef992b78196d2",
+                "80acc9ba889e43d0"
+            ]
+        ]
+    },
+    {
+        "id": "0ef78485b7b147f0",
+        "type": "inject",
+        "z": "647ee1833c7368d1",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "23.423",
+        "payloadType": "num",
+        "x": 190,
+        "y": 300,
+        "wires": [
+            [
+                "87a700f263d8ec82"
+            ]
+        ]
+    },
+    {
+        "id": "f1efb117ed4d410f",
+        "type": "inject",
+        "z": "b7a06ba01b2a849a",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 120,
+        "wires": [
+            [
+                "3ce6cc37e48c2977"
+            ]
+        ]
+    },
+    {
+        "id": "b6bc3309b0b8cde6",
+        "type": "http request",
+        "z": "b7a06ba01b2a849a",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://127.0.0.1:1885/sensores/{{t}}/{{h}}",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 730,
+        "y": 120,
+        "wires": [
+            [
+                "c897edb23b67b857"
+            ]
+        ]
+    },
+    {
+        "id": "c897edb23b67b857",
+        "type": "debug",
+        "z": "b7a06ba01b2a849a",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 940,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "3ce6cc37e48c2977",
+        "type": "random",
+        "z": "b7a06ba01b2a849a",
+        "name": "temperatura",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "t",
+        "x": 330,
+        "y": 120,
+        "wires": [
+            [
+                "f0509fd764be5679"
+            ]
+        ]
+    },
+    {
+        "id": "f0509fd764be5679",
+        "type": "random",
+        "z": "b7a06ba01b2a849a",
+        "name": "humedad",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "h",
+        "x": 500,
+        "y": 120,
+        "wires": [
+            [
+                "b6bc3309b0b8cde6"
+            ]
+        ]
+    },
+    {
+        "id": "d8b1be76b66c0df9",
+        "type": "debug",
+        "z": "aac481d5cd2fb5c0",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "421ea2bf39a4d7d5",
+        "type": "http in",
+        "z": "aac481d5cd2fb5c0",
+        "name": "",
+        "url": "/sensores/:temp/:hum",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 190,
+        "y": 240,
+        "wires": [
+            [
+                "d8b1be76b66c0df9",
+                "72a464077a0e498e",
+                "cc021d577f591b54",
+                "b7f009713d331479"
+            ]
+        ]
+    },
+    {
+        "id": "42c626d26343730c",
+        "type": "http response",
+        "z": "aac481d5cd2fb5c0",
+        "name": "OK",
+        "statusCode": "200",
+        "headers": {},
+        "x": 770,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "abce33cde59c8989",
+        "type": "ui-gauge",
+        "z": "aac481d5cd2fb5c0",
+        "name": "temperatura",
+        "group": "5a249a6916208e90",
+        "order": 1,
+        "value": "$round(payload,2)",
+        "valueType": "jsonata",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "40",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "50",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 790,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "95ec1bb71b46d656",
+        "type": "ui-gauge",
+        "z": "aac481d5cd2fb5c0",
+        "name": "humedad",
+        "group": "5a249a6916208e90",
+        "order": 2,
+        "value": "$round(payload,2)",
+        "valueType": "jsonata",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Humedad",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 780,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "72a464077a0e498e",
+        "type": "change",
+        "z": "aac481d5cd2fb5c0",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "$number(req.params.temp)",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 560,
+        "y": 220,
+        "wires": [
+            [
+                "abce33cde59c8989"
+            ]
+        ]
+    },
+    {
+        "id": "cc021d577f591b54",
+        "type": "change",
+        "z": "aac481d5cd2fb5c0",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": " $number(req.params.hum)",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 560,
+        "y": 280,
+        "wires": [
+            [
+                "95ec1bb71b46d656"
+            ]
+        ]
+    },
+    {
+        "id": "b7f009713d331479",
+        "type": "template",
+        "z": "aac481d5cd2fb5c0",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "html",
+        "syntax": "mustache",
+        "template": "<!DOCTYPE html>\n<html lang=\"es\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Sensores</title>\n</head>\n<body>\n  <h1>Monitor de Sensores</h1>\n  <p>Temperatura: <b>{{req.params.temp}}</b> °C</p>\n  <p>Humedad: <b>{{req.params.hum}}</b> %</p>\n</body>\n</html>",
+        "output": "str",
+        "x": 540,
+        "y": 100,
+        "wires": [
+            [
+                "42c626d26343730c"
+            ]
+        ]
+    },
+    {
+        "id": "fc7314bdb38eaa9f",
+        "type": "debug",
+        "z": "cb3a492d7ec5a358",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "2d193b1e9d361a68",
+        "type": "openweathermap in",
+        "z": "cb3a492d7ec5a358",
+        "name": "",
+        "wtype": "current",
+        "lon": "",
+        "lat": "",
+        "city": "Pasaje",
+        "country": "Ecuador",
+        "language": "es",
+        "x": 170,
+        "y": 140,
+        "wires": [
+            [
+                "fc7314bdb38eaa9f"
+            ]
+        ]
+    },
+    {
+        "id": "78c32f7510cc356c",
+        "type": "http request",
+        "z": "6e6159ea23bf5c1e",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": " https://api.weatherstack.com/current?access_key=a56fc0b67a761b7959892e2e4bf4f377&query={{payload}}",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 450,
+        "y": 180,
+        "wires": [
+            [
+                "0533d171221203a0"
+            ]
+        ]
+    },
+    {
+        "id": "6296790ee5648ccd",
+        "type": "debug",
+        "z": "6e6159ea23bf5c1e",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "5d5a9b022d58f301",
+        "type": "inject",
+        "z": "6e6159ea23bf5c1e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 80,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4a2f8b94e4c74b7e",
+        "type": "ui-gauge",
+        "z": "6e6159ea23bf5c1e",
+        "name": "temperatura",
+        "group": "15a3fa736c210cc1",
+        "order": 2,
+        "value": "payload.current.temperature",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 830,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "eefbc6b8ec467d20",
+        "type": "ui-gauge",
+        "z": "6e6159ea23bf5c1e",
+        "name": "Humedad",
+        "group": "15a3fa736c210cc1",
+        "order": 3,
+        "value": "payload.current.humidity",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Humedad",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 820,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8b65e18181132319",
+        "type": "change",
+        "z": "6e6159ea23bf5c1e",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.request.query",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 840,
+        "y": 240,
+        "wires": [
+            [
+                "465f1ff0c0588d16"
+            ]
+        ]
+    },
+    {
+        "id": "465f1ff0c0588d16",
+        "type": "ui-text",
+        "z": "6e6159ea23bf5c1e",
+        "group": "15a3fa736c210cc1",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Locacion:",
+        "format": "{{msg.payload}}",
+        "layout": "row-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#8b3a3a",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1020,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "2c89d4c8d443f169",
+        "type": "ui-text-input",
+        "z": "6e6159ea23bf5c1e",
+        "group": "15a3fa736c210cc1",
+        "name": "",
+        "label": "text",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 270,
+        "y": 180,
+        "wires": [
+            [
+                "78c32f7510cc356c",
+                "6296790ee5648ccd"
+            ]
+        ]
+    },
+    {
+        "id": "0533d171221203a0",
+        "type": "json",
+        "z": "6e6159ea23bf5c1e",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 630,
+        "y": 180,
+        "wires": [
+            [
+                "4a2f8b94e4c74b7e",
+                "eefbc6b8ec467d20",
+                "8b65e18181132319"
+            ]
+        ]
+    },
+    {
+        "id": "6eb58f8780322106",
+        "type": "ui-markdown",
+        "z": "196a18a672f2fec7",
+        "g": "cfec49974f0983f1",
+        "group": "e26cc85ef8bd5708",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "content": "# UTMACH\n\n# First-Tier Header\nHello There, this is a paragraph that is split over\nmultiple lines in the source, but displays as a single\nformatted paragraph.\n\nTo start a new paragraph, we separate it with a blank line\nfrom the previous paragraph.\n## Second-Tier Header\n- this is a bullet point list\n- this is another item in the list\n### Third-Tier Header\n1. this is a numbered list\n2. this is another item in the list\n#### Fourth-Tier Header\n- Link --> [Grupo 1](/dashboard/page11)\n- Link --> [Grupo 2](/dashboard/page13)\n",
+        "className": "",
+        "x": 170,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f856bf9713c7d1b5",
+        "type": "comment",
+        "z": "196a18a672f2fec7",
+        "g": "cfec49974f0983f1",
+        "name": "home",
+        "info": "",
+        "x": 150,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "944b5926cbdc56dc",
+        "type": "inject",
+        "z": "196a18a672f2fec7",
+        "g": "cf2e58e4a690fbda",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 420,
+        "y": 420,
+        "wires": [
+            [
+                "772fa2f447480695"
+            ]
+        ]
+    },
+    {
+        "id": "772fa2f447480695",
+        "type": "random",
+        "z": "196a18a672f2fec7",
+        "g": "cf2e58e4a690fbda",
+        "name": "",
+        "low": 1,
+        "high": 10,
+        "inte": "true",
+        "property": "payload",
+        "x": 600,
+        "y": 420,
+        "wires": [
+            [
+                "604cd1e064a0f5a1"
+            ]
+        ]
+    },
+    {
+        "id": "f0737a7468a8b8ba",
+        "type": "ui-button",
+        "z": "196a18a672f2fec7",
+        "g": "cf2e58e4a690fbda",
+        "group": "458cfbc83160a338",
+        "name": "Return Home",
+        "label": "Volver",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "keyboard-backspace",
+        "iconPosition": "left",
+        "payload": "Laboratorio 7",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 590,
+        "y": 580,
+        "wires": [
+            [
+                "8cfacc774bfc7188"
+            ]
+        ]
+    },
+    {
+        "id": "8cfacc774bfc7188",
+        "type": "ui-control",
+        "z": "196a18a672f2fec7",
+        "g": "cf2e58e4a690fbda",
+        "name": "",
+        "ui": "4074f56338e0c6cd",
+        "events": "change",
+        "x": 800,
+        "y": 580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f1a1f8e34d54674d",
+        "type": "comment",
+        "z": "196a18a672f2fec7",
+        "g": "cf2e58e4a690fbda",
+        "name": "Grupo 2",
+        "info": "",
+        "x": 420,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "604cd1e064a0f5a1",
+        "type": "ui-gauge",
+        "z": "196a18a672f2fec7",
+        "g": "cf2e58e4a690fbda",
+        "name": "",
+        "group": "458cfbc83160a338",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 810,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ed98ab0f4215bc20",
+        "type": "ui-button",
+        "z": "196a18a672f2fec7",
+        "g": "cf2e58e4a690fbda",
+        "group": "458cfbc83160a338",
+        "name": "izquierda",
+        "label": "",
+        "order": 1,
+        "width": "1",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "arrow-left-bold",
+        "iconPosition": "left",
+        "payload": "Lab 7 - Grupo 1",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 600,
+        "y": 520,
+        "wires": [
+            [
+                "8cfacc774bfc7188"
+            ]
+        ]
+    },
+    {
+        "id": "12bf32deabedf9e4",
+        "type": "inject",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 400,
+        "y": 100,
+        "wires": [
+            [
+                "525409d753daf2fe"
+            ]
+        ]
+    },
+    {
+        "id": "525409d753daf2fe",
+        "type": "random",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "name": "",
+        "low": 1,
+        "high": 10,
+        "inte": "true",
+        "property": "payload",
+        "x": 580,
+        "y": 100,
+        "wires": [
+            [
+                "c4bba4a918f02857"
+            ]
+        ]
+    },
+    {
+        "id": "c4bba4a918f02857",
+        "type": "ui-text",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "group": "982ca0601e8c4fd6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "Grupo 1",
+        "label": "text",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#8b3a3a",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 800,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "3cb03bdcd8d22463",
+        "type": "ui-button",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "group": "982ca0601e8c4fd6",
+        "name": "Return Home",
+        "label": "Volver",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "keyboard-backspace",
+        "iconPosition": "left",
+        "payload": "Laboratorio 7",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 590,
+        "y": 280,
+        "wires": [
+            [
+                "a3cbce08204112a9"
+            ]
+        ]
+    },
+    {
+        "id": "a3cbce08204112a9",
+        "type": "ui-control",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "name": "",
+        "ui": "4074f56338e0c6cd",
+        "events": "all",
+        "x": 800,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b417f46410172aae",
+        "type": "comment",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "name": "Grupo 1",
+        "info": "",
+        "x": 380,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "5ef62a257b52ab0d",
+        "type": "ui-button",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "group": "982ca0601e8c4fd6",
+        "name": "derecha",
+        "label": "",
+        "order": 2,
+        "width": "1",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "arrow-right-bold",
+        "iconPosition": "left",
+        "payload": "Lab 7 - Grupo 2",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 600,
+        "y": 240,
+        "wires": [
+            [
+                "a3cbce08204112a9"
+            ]
+        ]
+    },
+    {
+        "id": "f4ca55907b052ed3",
+        "type": "ui-button",
+        "z": "196a18a672f2fec7",
+        "g": "6f9ebe4b72cf02b1",
+        "group": "982ca0601e8c4fd6",
+        "name": "izquierda",
+        "label": "",
+        "order": 1,
+        "width": "1",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "arrow-left-bold",
+        "iconPosition": "left",
+        "payload": "Laboratorio 7",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "str",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 600,
+        "y": 200,
+        "wires": [
+            [
+                "a3cbce08204112a9"
+            ]
+        ]
+    },
+    {
+        "id": "6bae2efed9d8e2bc",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.30.2",
+            "node-red-node-random": "0.4.1",
+            "@flowfuse/node-red-dashboard-2-ui-led": "1.1.0",
+            "node-red-node-openweathermap": "1.0.1"
+        }
+    }
+]
